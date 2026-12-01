@@ -1,15 +1,21 @@
 package com.radiokoza.controller;
 
 import com.radiokoza.model.Song;
-import com.radiokoza.repository.SongRepository;
 import com.radiokoza.service.SongService;
-import org.springframework.web.bind.annotation.*;
+import org.springframework.web.bind.annotation.DeleteMapping;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
 
 import java.util.List;
 
 @RestController
 @RequestMapping("/api/songs")
-@CrossOrigin(origins = "${app.cors.allowed-origin}")
 public class SongController {
     private final SongService songService;
 

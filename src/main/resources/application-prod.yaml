@@ -9,7 +9,9 @@ spring:
 
 app:
   cors:
-    allowed-origin: https://radio-koza.site
+    allowed-origins:
+      - https://koza-frontend.onrender.com
+      - https://radio-koza.site
 
 logging:
   level:
