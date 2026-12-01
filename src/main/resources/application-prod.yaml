@@ -7,10 +7,10 @@ spring:
   jpa:
     show-sql: false
 
-  app:
-    cors:
-      allowed-origin: https://radio-koza.site
+app:
+  cors:
+    allowed-origin: https://radio-koza.site
 
-  logging:
-    level:
-      org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping: TRACE
+logging:
+  level:
+    org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping: TRACE
